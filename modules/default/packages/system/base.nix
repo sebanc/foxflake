@@ -40,6 +40,7 @@ with lib;
       gcc
       git
       gnumake
+      go
       gradle
       gzip
       jdk
