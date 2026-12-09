@@ -25,7 +25,6 @@ with lib;
 
     services.pipewire = {
       enable = mkDefault true;
-      jack.enable = mkDefault true;
       pulse.enable = mkDefault true;
       alsa = {
         enable = mkDefault true;
