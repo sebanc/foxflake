@@ -45,8 +45,6 @@ with lib;
       gzip
       jdk
       jq
-      llvmPackages.llvm
-      llvmPackages.lld
       lm_sensors
       lsof
       lz4
@@ -61,6 +59,9 @@ with lib;
       pv
       rust-bindgen
       rustc
+      rustc.llvmPackages.llvm
+      rustc.llvmPackages.llvm.dev
+      rustc.llvmPackages.lld
       rustfmt
       squashfsTools
       sysstat
