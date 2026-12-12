@@ -80,6 +80,7 @@ with lib;
       ];
     };
     programs = {
+      kde-pim.enable = mkOverride 999 false;
       kdeconnect.enable = mkDefault true;
       partition-manager.enable = mkDefault true;
     };
